@@ -1,0 +1,6 @@
+.env
+/*.github
+docker-compose.yml
+/.venv
+/__pycache__
+/docker/
